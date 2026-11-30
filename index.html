@@ -9,28 +9,26 @@
 <body>
 
   <header class="site-header">
-    <h1 id="site-title">Maple &amp; Co. Café</h1>
+    <h1>Maple &amp; Co. Café</h1>
     <nav>
       <a href="#menu">Menu</a>
-      <a href="#order">Order</a>
-      <a href="#specials">Specials</a>
+      <a href="#special">Specials</a>
     </nav>
   </header>
 
-  <section class="hero">
-    <img src="images/shop-hero.jpg" alt="Inside the café on a foggy morning">
-    <div class="hero-text">
-      <p class="tagline">Coffee roasted slow, served warm.</p>
-      <a href="#order" class="btn btn-primery">Order now</a>
-    </div>
-  </section>
+  <img class="hero" src="images/shop-hero.jpg" alt="Inside a bright café with a counter, shelves of coffee bags and small tables">
+
+  <div class="intro">
+    <p class="tagline">Coffee roasted slow, served warm.</p>
+    <a href="#menu" class="btn btn-primery">See the menu</a>
+  </div>
 
   <main>
     <section class="menu" id="menu">
       <h2>Today's menu</h2>
 
       <article>
-        <img src="images/espreso.jpg" alt="A double espresso">
+        <img src="images/espreso.jpg" alt="A cup of espresso on a saucer">
         <h3>Espresso</h3>
         <p>Rich, bold and over in three sips.</p>
       </article>
@@ -44,23 +42,9 @@
       <p class="menu-note">Note: all pastries are baked in-house and sell out by noon.</p>
     </section>
 
-    <section class="order" id="order">
-      <h2>Quick order</h2>
-      <form id="orderForm">
-        <input type="number" id="qty" value="1" min="1">
-        <select id="item">
-          <option value="3.50">Espresso — $3.50</option>
-          <option value="4.25">Croissant — $4.25</option>
-          <option value="5.00">Latte — $5.00</option>
-        </select>
-        <button type="submit" class="btn btn-primary">Calculate total</button>
-      </form>
-      <p id="total" aria-live="polite"></p>
-    </section>
-
-    <section class="specials" id="specials">
+    <section id="specials">
       <h2>Weekend specials</h2>
-      <div class="wide-banner">
+      <div class="banner">
         Saturday &amp; Sunday only: buy any drink, get a pastry half price.
       </div>
     </section>
@@ -70,6 +54,5 @@
     <p>&copy; 2026 Maple &amp; Co. Café — 12 Harbour Street</p>
   </footer>
 
-  <script src="app.js"></script>
 </body>
 </html>
